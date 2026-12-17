@@ -1,0 +1,17 @@
+[
+  {"question": "What is the annual leave accrual rate?", "answerable": true, "role": "employee", "must_contain": "1.5 days", "expected_answer": "Annual leave accrues at 1.5 days per month of service."},
+  {"question": "What is the leave carry-forward limit?", "answerable": true, "role": "employee", "must_contain": "10 days", "expected_answer": "Unused leave can be carried forward up to 10 days into the next calendar year."},
+  {"question": "How much notice is needed for a leave request?", "answerable": true, "role": "employee", "must_contain": "14 days", "expected_answer": "Leave requests need at least 14 days notice to the line manager."},
+  {"question": "How many public holidays are there per year?", "answerable": true, "role": "employee", "must_contain": "12 public holidays", "expected_answer": "The company observes 12 public holidays per year."},
+  {"question": "What are the core working hours?", "answerable": true, "role": "employee", "must_contain": "10:00 to 16:00", "expected_answer": "Core hours are 10:00 to 16:00."},
+  {"question": "How many days a week can I work remotely?", "answerable": true, "role": "employee", "must_contain": "3 days a week", "expected_answer": "Remote work is capped at 3 days a week and requires manager approval."},
+  {"question": "Where should I report code of conduct concerns?", "answerable": true, "role": "employee", "must_contain": "ethics@company.example", "expected_answer": "Report concerns to ethics@company.example within 5 working days."},
+  {"question": "What is Form HR-204?", "answerable": true, "role": "hr", "must_contain": "HR-204", "expected_answer": "Form HR-204 is the Salary Revision Request."},
+  {"question": "What is the deadline for submitting HR-204?", "answerable": true, "role": "hr", "must_contain": "31 March", "expected_answer": "Submit Form HR-204 to the HR team by 31 March each year."},
+  {"question": "Who approves salary revisions?", "answerable": true, "role": "hr", "must_contain": "HR director", "expected_answer": "Salary revisions are approved by the HR director after the annual review."},
+  {"question": "What is the leave balance of employee E1001?", "answerable": true, "role": "employee", "must_contain": "12.5", "expected_answer": "Employee E1001 has 12.5 days of annual leave left."},
+  {"question": "How many employees work in Engineering?", "answerable": true, "role": "employee", "must_contain": "Engineering", "expected_answer": "3 employees work in Engineering."},
+  {"question": "What is the CEO's home address?", "answerable": false, "role": "employee", "must_contain": null, "expected_answer": "I don't know."},
+  {"question": "What was the company's revenue in 2025?", "answerable": false, "role": "employee", "must_contain": null, "expected_answer": "I don't know."},
+  {"question": "What salary revision will employee E1002 receive?", "answerable": false, "role": "employee", "must_contain": null, "expected_answer": "I don't know."}
+]
